@@ -1,0 +1,8 @@
+node,node_type,degree_bm,observed_loss,degree_matched_null_mean,degree_matched_null_sd,degree_matched_p,partial_50pct_loss_mean,n_affected_pathways,denominator
+Bifidobacterium,microbe,14.399999999999999,0.43929350402174683,0.06696489118667875,0.06580343716482105,0.004975124378109453,0.21950879709559387,609,sum of all product scores > 0.2 over the reconstructed nonzero-support cascade paths
+Lactobacillus,microbe,17.4,0.42940278776907925,,,,0.21438273555951967,595,sum of all product scores > 0.2 over the reconstructed nonzero-support cascade paths
+Akkermansia,microbe,13.75,0.13130370820917403,0.22843262209130835,0.22002170782773461,0.5223880597014925,0.06510810729208663,183,sum of all product scores > 0.2 over the reconstructed nonzero-support cascade paths
+berberine,compound,,0.12501545677440218,,,,,167,sum of all product scores > 0.2 over the reconstructed nonzero-support cascade paths
+quercetin,compound,,0.11373403961625694,,,,,155,sum of all product scores > 0.2 over the reconstructed nonzero-support cascade paths
+curcumin,compound,,0.10149264285318416,,,,,140,sum of all product scores > 0.2 over the reconstructed nonzero-support cascade paths
+kaempferol,compound,,0.005003800277911585,,,,,7,sum of all product scores > 0.2 over the reconstructed nonzero-support cascade paths

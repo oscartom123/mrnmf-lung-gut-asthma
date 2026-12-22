@@ -1,0 +1,2 @@
+discovery_cohort,validation_cohort,signature_definition,n_signature_genes,mean_t_signature,mean_t_background,competitive_wilcoxon_p,permutation_p_2000,panel_genes_nominal_p05,panel_genes
+GSE143303 (GPL10558),"GSE64913 (GPL570, peripheral airway epithelium)","FDR<0.05 & t>0 (asthma up-regulated) in GSE143303, restricted to genes measured in GSE64913",826,-0.02895,-0.17516,0.1814545236648965,0.004497751124437781,3,"POSTN, CLCA1, SERPINB1, MUC5AC, FFAR2 (pre-specified type-2 / remodelling markers)"

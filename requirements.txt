@@ -1,0 +1,13 @@
+# Core dependencies required to reproduce the revised results (steps 1-4)
+# Verified with Python 3.9.5 on Windows
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+openpyxl==3.1.5
+
+# Optional dependencies required only by code/original_manifest_pipeline.py
+# (the original submitted pipeline, retained for traceability and figure generation)
+# matplotlib>=3.7
+# seaborn>=0.12
+# tqdm>=4.65

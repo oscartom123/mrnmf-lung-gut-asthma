@@ -1,0 +1,13 @@
+{
+  "mean_degree_2E_over_N": 26.111874386653582,
+  "manuscript_reported_mean_degree": 25.081,
+  "ct_raw_rows": 35000,
+  "ct_unique_pairs": 35000,
+  "ct_matrix_shape": [
+    373,
+    308
+  ],
+  "ct_density_pct": 30.465513039239582,
+  "manuscript_ct_section_231": 39735,
+  "manuscript_ct_section_31": 3735
+}

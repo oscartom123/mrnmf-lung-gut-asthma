@@ -1,0 +1,75 @@
+{
+  "manuscript": "Multi-Layer Network Reconstruction and Virtual Perturbation Analysis Reveal a Lung-Gut Axis Regulatory Framework in Asthma",
+  "correction_log": [
+    {
+      "location": "Section 2.2",
+      "item": "GSE143303 platform and preprocessing",
+      "corrected_value": "GPL10558 (Illumina HumanHT-12 V4.0 expression beadchip), 47 severe asthma and 13 healthy control bronchial biopsies; processed probe-level series matrix supplied by GEO (log2-transformed, quantile-normalized), probes mapped to gene symbols with GPL10558 annotation. No CEL files and no RMA step.",
+      "previous_incorrect_value": "Affymetrix Human Gene 1.0 ST Array; raw CEL processed by RMA",
+      "source_reference": "Sanchez-Ovando S, Simpson JL, Barker D, Baines KJ, Wark PA. Clin Exp Allergy. 2021;51(10):1279-1294. doi:10.1111/cea.13986. PMID: 34245071",
+      "previous_incorrect_pmid": "31226880 (unrelated citation; corrected in Section 2.2 without adding a reference-list entry)"
+    },
+    {
+      "location": "Section 2.3.1 and Section 3.1",
+      "item": "Compound-target connections",
+      "corrected_value": 35000,
+      "previous_incorrect_values": [39735, 3735]
+    },
+    {
+      "location": "Section 2.5 / Table S5",
+      "item": "Permutation test",
+      "corrected_value": "1000 degree-preserving permutations implemented as 2x2 edge swaps with fixed row and column sums",
+      "previous_incorrect_value": "50 permutations performed by shuffling array rows"
+    }
+  ],
+  "geo_datasets": [
+    {
+      "accession": "GSE143303",
+      "platform": "GPL10558",
+      "platform_name": "Illumina HumanHT-12 V4.0 expression beadchip",
+      "design": "47 severe asthma vs 13 healthy control bronchial biopsies",
+      "role": "Diagonal DEG weights for network anchoring; CIBERSORT immune deconvolution; source of the 896-gene up-regulated signature used in GSE64913 testing",
+      "local_file": "external_data/GSE143303_series_matrix.txt.gz",
+      "annotation_file": "external_data/GPL10558.annot.gz",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143303"
+    },
+    {
+      "accession": "GSE147878",
+      "platform": "GPL10558",
+      "design": "13 healthy, 18 mild/moderate asthma, 42 severe asthma endobronchial biopsies",
+      "role": "Independent Route 1 validation: 27 pre-specified hub targets, severe asthma vs healthy",
+      "local_file": "external_data/GSE147878_series_matrix.txt.gz",
+      "annotation_file": "external_data/GPL10558.annot.gz",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147878"
+    },
+    {
+      "accession": "GSE64913",
+      "platform": "GPL570",
+      "design": "19 healthy and 15 severe asthma peripheral airway epithelium samples",
+      "role": "Independent Route 2 validation: competitive gene-set test and pre-specified five-gene epithelial-remodelling panel",
+      "local_file": "external_data/GSE64913_series_matrix.txt.gz",
+      "annotation_file": "external_data/GPL570.annot.gz",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64913"
+    }
+  ],
+  "cibersort_fractions": [
+    {
+      "file": "external_data/cibersort/CIBERSORT_fractions_19sample_mixture.csv",
+      "description": "Original 19-sample mixture used for the submitted analysis; retained for traceability of the multiple-testing correction"
+    },
+    {
+      "file": "external_data/cibersort/CIBERSORT_fractions_GSE143303_60samples.csv",
+      "description": "CIBERSORT on the full 60-sample GSE143303 series matrix with BH-FDR across 22 LM22 cell types"
+    }
+  ],
+  "database_versions": "See Supplementary Table S16 (Database version transparency report) and source_tables/original_Supplementary_Tables.xlsx sheet S15_Database_Report",
+  "environment": {
+    "python": "3.9.5",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.6.1",
+    "openpyxl": "3.1.5",
+    "random_seed": 2024
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "platform_id": "GPL10558",
+  "title": "Transcriptomic profiling of inflammatory phenotypes of severe asthma using endobronchial biopsies",
+  "design": "This cross-sectional study examined endobronchial biopsies from 47 adults with severe asthma and different inflammatory phenotypes; neutrophilic (n = 9), eosinophilic (n = 22) and paucigranulocytic (n = 16) and healthy controls (n=13).",
+  "n_samples": 60,
+  "actual_platform_name": "Illumina HumanHT-12 V4.0 expression beadchip (GPL10558)",
+  "manuscript_claim": "Affymetrix Human Gene 1.0 ST Array; raw CEL processed by RMA",
+  "verdict": "Manuscript claim is incorrect; GEO record and series matrix both specify GPL10558 (Illumina)."
+}
